@@ -71,9 +71,16 @@ Browser (Next.js pages, cart state)
 
 Screenshots were taken from a local production build using the project's own sample catalog. The home-page background video is not shown in them.
 
+## Documentation
+
+- [Documentation](docs/README.md): features, platforms and how to try it
+- [Changelog](CHANGELOG.md): what changed and when
+
 ## Source code
 
 The source code is private. It is available on request for hiring review.
+
+<p align="center"><img src="assets/source/private-repo.png" width="760" alt="Private repository on GitHub" /><br><sub>The private repository on GitHub.</sub></p>
 
 ## Credits
 
